@@ -1,3 +1,4 @@
+/you/have/to/check/what/makeplist/gives/you
 bin/mudlet
 %%LUA_MODLIBDIR%%/brimworks/zip.so
 %%LUA_MODLIBDIR%%/lfs.so
@@ -445,6 +446,7 @@ share/mudlet/tests/GeyserVBox_spec.lua
 share/mudlet/tests/GeyserWindow_spec.lua
 share/mudlet/tests/HostApi_spec.lua
 share/mudlet/tests/IDManager_spec.lua
+share/mudlet/tests/IngestSgrFuzz_spec.lua
 share/mudlet/tests/InsertTextNewline_spec.lua
 share/mudlet/tests/KeyBinds_spec.lua
 share/mudlet/tests/LegacyEncodingFuzz_spec.lua
