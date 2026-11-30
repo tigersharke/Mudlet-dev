@@ -409,6 +409,7 @@ share/mudlet/tests/CursorShapes_spec.lua
 share/mudlet/tests/DB_spec.lua
 share/mudlet/tests/DateTime_spec.lua
 share/mudlet/tests/DebugTools_spec.lua
+share/mudlet/tests/DeleteOldProfiles_spec.lua
 share/mudlet/tests/Discord_spec.lua
 share/mudlet/tests/EchoLineFeeds_spec.lua
 share/mudlet/tests/EditorFont_spec.lua
@@ -422,6 +423,7 @@ share/mudlet/tests/GenericMapperLines_spec.lua
 share/mudlet/tests/GenericMapperMapLoad_spec.lua
 share/mudlet/tests/GenericMapperMapWindow_spec.lua
 share/mudlet/tests/GenericMapperMoves_spec.lua
+share/mudlet/tests/GenericMapperSpeedwalk_spec.lua
 share/mudlet/tests/GenericMapperStartMapping_spec.lua
 share/mudlet/tests/GenericMapperSwedish_spec.lua
 share/mudlet/tests/GenericMapperUtf8_spec.lua
@@ -445,6 +447,7 @@ share/mudlet/tests/HostApi_spec.lua
 share/mudlet/tests/IDManager_spec.lua
 share/mudlet/tests/InsertTextNewline_spec.lua
 share/mudlet/tests/KeyBinds_spec.lua
+share/mudlet/tests/LegacyEncodingFuzz_spec.lua
 share/mudlet/tests/LuaApiContracts_spec.lua
 share/mudlet/tests/LuaGlobal_spec.lua
 share/mudlet/tests/MSP_spec.lua
@@ -557,6 +560,7 @@ share/mudlet/tests/fixtures/packages/sources/mudlet-spec-badxml/config.lua
 share/mudlet/tests/fixtures/packages/sources/mudlet-spec-badxml/mudlet-spec-badxml.xml
 share/mudlet/tests/fixtures/packages/sources/mudlet-spec-brokenscripts/config.lua
 share/mudlet/tests/fixtures/packages/sources/mudlet-spec-brokenscripts/mudlet-spec-brokenscripts.xml
+share/mudlet/tests/fixtures/packages/sources/mudlet-spec-buttonskeystimers/mudlet-spec-buttonskeystimers.xml
 share/mudlet/tests/fixtures/packages/sources/mudlet-spec-claimsmedia/config.lua
 share/mudlet/tests/fixtures/packages/sources/mudlet-spec-claimsmedia/mudlet-spec-claimsmedia.xml
 share/mudlet/tests/fixtures/packages/sources/mudlet-spec-colorfilter/mudlet-spec-colorfilter.xml

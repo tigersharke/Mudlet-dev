@@ -1,6 +1,6 @@
 ### PORTNAME block ##--------------------------------------------------------------------------------------
 PORTNAME=	Mudlet
-DISTVERSION=	g20261117
+DISTVERSION=	g20261123
 CATEGORIES=	games
 MASTER_SITES=	GH
 PKGNAMESUFFIX=	-dev
@@ -56,7 +56,7 @@ USES=		lua:51 cmake ninja gnome sqlite qt:6 desktop-file-utils gl pkgconfig gett
 
 USE_GITHUB=	nodefaults
 GH_ACCOUNT=	Mudlet
-GH_TAGNAME=	6d49337bb0a76b6488bb11a810b21cbde1d33f92
+GH_TAGNAME=	0ad7a5f73ea757564dd578d7aeb49b85281c293a
 GH_TUPLE= \
 		Mudlet:edbee-lib:${EDB}:edbeelib/3rdparty/edbee-lib \
 		martin-eden:lua_code_formatter:${LCF}:lua_code_formatter/3rdparty/lcf \
