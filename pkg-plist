@@ -70,6 +70,8 @@ share/mudlet/lua/geyser/GeyserGauge.lua
 share/mudlet/lua/geyser/GeyserGeyser.lua
 share/mudlet/lua/geyser/GeyserHBox.lua
 share/mudlet/lua/geyser/GeyserLabel.lua
+share/mudlet/lua/geyser/GeyserList.lua
+share/mudlet/lua/geyser/GeyserListItem.lua
 share/mudlet/lua/geyser/GeyserMapper.lua
 share/mudlet/lua/geyser/GeyserMiniConsole.lua
 share/mudlet/lua/geyser/GeyserReposition.lua
@@ -388,6 +390,7 @@ share/mudlet/tests/AddonCommand_spec.lua
 share/mudlet/tests/Alias_spec.lua
 share/mudlet/tests/ApiArgFuzz_spec.lua
 share/mudlet/tests/BeforeMapWidget_spec.lua
+share/mudlet/tests/BlinkTextTeardown_spec.lua
 share/mudlet/tests/BufferManipFuzz_spec.lua
 share/mudlet/tests/BufferTrimCursor_spec.lua
 share/mudlet/tests/CommandLine_spec.lua
@@ -423,6 +426,7 @@ share/mudlet/tests/GenericMapperLines_spec.lua
 share/mudlet/tests/GenericMapperMapLoad_spec.lua
 share/mudlet/tests/GenericMapperMapWindow_spec.lua
 share/mudlet/tests/GenericMapperMoves_spec.lua
+share/mudlet/tests/GenericMapperPath_spec.lua
 share/mudlet/tests/GenericMapperSpeedwalk_spec.lua
 share/mudlet/tests/GenericMapperStartMapping_spec.lua
 share/mudlet/tests/GenericMapperSwedish_spec.lua
@@ -435,6 +439,8 @@ share/mudlet/tests/GeyserContainer_spec.lua
 share/mudlet/tests/GeyserGauge_spec.lua
 share/mudlet/tests/GeyserHBox_spec.lua
 share/mudlet/tests/GeyserLabel_spec.lua
+share/mudlet/tests/GeyserListItem_spec.lua
+share/mudlet/tests/GeyserList_spec.lua
 share/mudlet/tests/GeyserMapper_spec.lua
 share/mudlet/tests/GeyserMiniConsole_spec.lua
 share/mudlet/tests/GeyserScrollBox_spec.lua
@@ -450,6 +456,7 @@ share/mudlet/tests/InsertTextNewline_spec.lua
 share/mudlet/tests/KeyBinds_spec.lua
 share/mudlet/tests/LegacyEncodingFuzz_spec.lua
 share/mudlet/tests/LuaApiContracts_spec.lua
+share/mudlet/tests/LuaErrorObjects_spec.lua
 share/mudlet/tests/LuaGlobal_spec.lua
 share/mudlet/tests/MSP_spec.lua
 share/mudlet/tests/MXPLinks_spec.lua
