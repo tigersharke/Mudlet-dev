@@ -421,6 +421,7 @@ share/mudlet/tests/EnableDisableByName_spec.lua
 share/mudlet/tests/GMCP_spec.lua
 share/mudlet/tests/GUIUtils_spec.lua
 share/mudlet/tests/GenericMapperEditGate_spec.lua
+share/mudlet/tests/GenericMapperHelp_spec.lua
 share/mudlet/tests/GenericMapperLabels_spec.lua
 share/mudlet/tests/GenericMapperLines_spec.lua
 share/mudlet/tests/GenericMapperMapLoad_spec.lua
@@ -463,8 +464,10 @@ share/mudlet/tests/MXPLinks_spec.lua
 share/mudlet/tests/MXPTags_spec.lua
 share/mudlet/tests/MXP_spec.lua
 share/mudlet/tests/MainConsoleEcho_spec.lua
+share/mudlet/tests/MainWindowInfo_spec.lua
 share/mudlet/tests/MapEmptinessChecks_spec.lua
 share/mudlet/tests/MapEnvironmentKit_spec.lua
+share/mudlet/tests/MapEvents_spec.lua
 share/mudlet/tests/MapFileAudit_spec.lua
 share/mudlet/tests/MapFileFuzz_spec.lua
 share/mudlet/tests/MapRoomTables_spec.lua
@@ -492,6 +495,7 @@ share/mudlet/tests/STT_spec.lua
 share/mudlet/tests/ServerEncoding_spec.lua
 share/mudlet/tests/ServerWrap_spec.lua
 share/mudlet/tests/Spawn_spec.lua
+share/mudlet/tests/StarterUiChatWelcome_spec.lua
 share/mudlet/tests/StringUtils_spec.lua
 share/mudlet/tests/SubConsoleEcho_spec.lua
 share/mudlet/tests/SubConsoleGeometry_spec.lua
