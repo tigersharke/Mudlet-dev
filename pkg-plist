@@ -428,6 +428,7 @@ share/mudlet/tests/GenericMapperMapLoad_spec.lua
 share/mudlet/tests/GenericMapperMapWindow_spec.lua
 share/mudlet/tests/GenericMapperMoves_spec.lua
 share/mudlet/tests/GenericMapperPath_spec.lua
+share/mudlet/tests/GenericMapperPrompt_spec.lua
 share/mudlet/tests/GenericMapperSpeedwalk_spec.lua
 share/mudlet/tests/GenericMapperStartMapping_spec.lua
 share/mudlet/tests/GenericMapperSwedish_spec.lua
@@ -465,6 +466,7 @@ share/mudlet/tests/MXPTags_spec.lua
 share/mudlet/tests/MXP_spec.lua
 share/mudlet/tests/MainConsoleEcho_spec.lua
 share/mudlet/tests/MainWindowInfo_spec.lua
+share/mudlet/tests/MapAreaHierarchy_spec.lua
 share/mudlet/tests/MapEmptinessChecks_spec.lua
 share/mudlet/tests/MapEnvironmentKit_spec.lua
 share/mudlet/tests/MapEvents_spec.lua
